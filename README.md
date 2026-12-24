@@ -111,10 +111,12 @@ $ tree ~/repositories/
 ```
 
 ### 🛡️ Security Research
-├── 🚩 [`sec-compendium`](https://github.com/Youchenjiang/sec-compendium) — 資安研訓平台與 CTF 題庫  
-├── 🔬 [`sec-code-research`](https://github.com/Youchenjiang/sec-code-research) — 程式碼安全學術研究  
-├── 🎯 [`sec-poc`](https://github.com/Youchenjiang/sec-poc) — 漏洞驗證 PoC 集  
-└── 🤖 [`wargame-bot`](https://github.com/Youchenjiang/wargame-bot) — HITCON Wargame 競賽題目自動化機器人 *(待整合)*  
+├── 🚩 [`sec-compendium`](https://github.com/Youchenjiang/sec-compendium) — 資安教材：怎麼學、怎麼教  
+├── 🧰 [`sec-range-kit`](https://github.com/Youchenjiang/sec-range-kit) — CTF、鑑識與攻防演練的可重用工具  
+├── 🔬 [`sec-code-research`](https://github.com/Youchenjiang/sec-code-research) — 程式碼安全論文知識庫  
+├── 🤖 [`wargame-bot`](https://github.com/Youchenjiang/wargame-bot) — HITCON Wargame 競賽題目自動化機器人 *(待整合)*  
+├── 🏁 [`sec-events`](https://github.com/Youchenjiang/sec-events) — 參賽紀錄與 write-up *(Private)*  
+└── 🏟️ [`sec-ctfd-platform`](https://github.com/Youchenjiang/sec-ctfd-platform) — 自辦競賽用的 CTFd 平台 *(Private)*  
 
 ### 🚀 Applications & Products
 ├── 🪟 [`Clickra`](https://github.com/Youchenjiang/Clickra) — Windows Shell 效率工具 *(MS Store)*  
