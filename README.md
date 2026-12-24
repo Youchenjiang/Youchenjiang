@@ -114,18 +114,15 @@ $ tree ~/repositories/
 ├── 🚩 [`sec-compendium`](https://github.com/Youchenjiang/sec-compendium) — Security handbooks, curricula and study-group material  
 ├── 🧰 [`sec-range-kit`](https://github.com/Youchenjiang/sec-range-kit) — Reusable tools for CTF, forensics and cyber range exercises  
 ├── 🔬 [`sec-code-research`](https://github.com/Youchenjiang/sec-code-research) — Knowledge base of code security papers  
-├── 🤖 [`wargame-bot`](https://github.com/Youchenjiang/wargame-bot) — Automation bot for HITCON Wargame challenges *(to be integrated)*  
-├── 🏁 [`sec-events`](https://github.com/Youchenjiang/sec-events) — Competition records and write-ups *(Private)*  
-└── 🏟️ [`sec-ctfd-platform`](https://github.com/Youchenjiang/sec-ctfd-platform) — CTFd platform for self-hosted contests *(Private)*  
+└── 🤖 [`wargame-bot`](https://github.com/Youchenjiang/wargame-bot) — Automation bot for HITCON Wargame challenges *(to be integrated)*  
 
 ### 🚀 Applications & Products
 ├── 🪟 [`Clickra`](https://github.com/Youchenjiang/Clickra) — Windows Shell productivity tool *(MS Store)*  
-├── ⌨️ [`app-tapster`](https://github.com/Youchenjiang/app-tapster) — Mouse and keyboard automation for Windows 11 *(WinUI 3 / MS Store)*  
+├── ⌨️ [`TapStrum`](https://github.com/Youchenjiang/TapStrum) — Mouse and keyboard automation for Windows 11 *(WinUI 3 / MS Store)*  
 ├── 🌐 [`app-portfolio`](https://github.com/Youchenjiang/app-portfolio) — Personal website and technical write-ups  
 ├── 🐾 [`app-wildwatch`](https://github.com/Youchenjiang/app-wildwatch) — Wildlife population simulation and observation game  
 ├── ♟️ [`app-dark-chess`](https://github.com/Youchenjiang/app-dark-chess) — Dark chess (Banqi) web game  
-├── 🍱 [`app-meal-ledger`](https://github.com/Youchenjiang/app-meal-ledger) — Meal expense tracking and statistics  
-└── 📖 [`app-novel-verse`](https://github.com/Youchenjiang/app-novel-verse) — Novel reading platform *(Private)*  
+└── 🍱 [`app-meal-ledger`](https://github.com/Youchenjiang/app-meal-ledger) — Meal expense tracking and statistics  
 
 ### ⚙️ Tools & Bots
 ├── 🤖 [`tool-scripts`](https://github.com/Youchenjiang/tool-scripts) — Automation scripts and a Discord broadcast bot  
@@ -135,22 +132,18 @@ $ tree ~/repositories/
 ### 📚 Knowledge Base
 ├── 💡 [`kb-methods`](https://github.com/Youchenjiang/kb-methods) — Selected development pitfalls and solutions  
 ├── 📑 [`kb-records`](https://github.com/Youchenjiang/kb-records) — Technical journey and daily notes  
-├── 🔒 [`kb-private`](https://github.com/Youchenjiang/kb-private) — Personal contacts and health records *(Private)*  
 └── 🎹 [`kb-piano-sheets`](https://github.com/Youchenjiang/kb-piano-sheets) — Piano sheet music collection  
 
 ### 🎓 Learning & Practice
 ├── 📊 [`learn-text-polarity`](https://github.com/Youchenjiang/learn-text-polarity) — Text sentiment polarity analysis (NLP)  
-├── 🎨 [`learn-frontend-projects`](https://github.com/Youchenjiang/learn-frontend-projects) — Interactive front-end practice projects  
-├── 🔌 [`learn-webapi`](https://github.com/Youchenjiang/learn-webapi) — ASP.NET Core Web API architecture practice *(Private)*  
-└── 🥋 [`learn-tennis-kata`](https://github.com/Youchenjiang/learn-tennis-kata) — TDD and refactoring practice *(Tennis Kata)* *(Private)*  
+└── 🎨 [`learn-frontend-projects`](https://github.com/Youchenjiang/learn-frontend-projects) — Interactive front-end practice projects  
 
 ### 🍴 Forks & Open Source
 ├── 📑 [`zotero-arxiv-daily`](https://github.com/Youchenjiang/zotero-arxiv-daily) — Daily arXiv paper recommendations  
 ├── 🧠 [`minimind`](https://github.com/Youchenjiang/minimind) — Fine-tuning experiments with a lightweight GPT model  
 ├── 📥 [`ebooks_downloader`](https://github.com/Youchenjiang/ebooks_downloader) — E-book downloader  
 ├── 🕹️ [`Tetris-JS-HTML-CSS-Express`](https://github.com/Youchenjiang/Tetris-JS-HTML-CSS-Express) — Classic Tetris  
-├── 👥 [`COSCUP-Lab`](https://github.com/Youchenjiang/COSCUP-Lab) — COSCUP open source conference labs  
-└── 📅 [`training-event`](https://github.com/Youchenjiang/training-event) — IT training event materials  
+└── 👥 [`COSCUP-Lab`](https://github.com/Youchenjiang/COSCUP-Lab) — COSCUP open source conference labs  
 
 ---
 
