@@ -111,46 +111,46 @@ $ tree ~/repositories/
 ```
 
 ### 🛡️ Security Research
-├── 🚩 [`sec-compendium`](https://github.com/Youchenjiang/sec-compendium) — 資安教材：怎麼學、怎麼教  
-├── 🧰 [`sec-range-kit`](https://github.com/Youchenjiang/sec-range-kit) — CTF、鑑識與攻防演練的可重用工具  
-├── 🔬 [`sec-code-research`](https://github.com/Youchenjiang/sec-code-research) — 程式碼安全論文知識庫  
-├── 🤖 [`wargame-bot`](https://github.com/Youchenjiang/wargame-bot) — HITCON Wargame 競賽題目自動化機器人 *(待整合)*  
-├── 🏁 [`sec-events`](https://github.com/Youchenjiang/sec-events) — 參賽紀錄與 write-up *(Private)*  
-└── 🏟️ [`sec-ctfd-platform`](https://github.com/Youchenjiang/sec-ctfd-platform) — 自辦競賽用的 CTFd 平台 *(Private)*  
+├── 🚩 [`sec-compendium`](https://github.com/Youchenjiang/sec-compendium) — Security handbooks, curricula and study-group material  
+├── 🧰 [`sec-range-kit`](https://github.com/Youchenjiang/sec-range-kit) — Reusable tools for CTF, forensics and cyber range exercises  
+├── 🔬 [`sec-code-research`](https://github.com/Youchenjiang/sec-code-research) — Knowledge base of code security papers  
+├── 🤖 [`wargame-bot`](https://github.com/Youchenjiang/wargame-bot) — Automation bot for HITCON Wargame challenges *(to be integrated)*  
+├── 🏁 [`sec-events`](https://github.com/Youchenjiang/sec-events) — Competition records and write-ups *(Private)*  
+└── 🏟️ [`sec-ctfd-platform`](https://github.com/Youchenjiang/sec-ctfd-platform) — CTFd platform for self-hosted contests *(Private)*  
 
 ### 🚀 Applications & Products
-├── 🪟 [`Clickra`](https://github.com/Youchenjiang/Clickra) — Windows Shell 效率工具 *(MS Store)*  
-├── ⌨️ [`app-tapster`](https://github.com/Youchenjiang/app-tapster) — Windows 11 滑鼠鍵盤自動化 *(WinUI 3 / MS Store)*  
-├── 🌐 [`app-portfolio`](https://github.com/Youchenjiang/app-portfolio) — 個人形象網站 & 技術 Writeup  
-├── 🐾 [`app-wildwatch`](https://github.com/Youchenjiang/app-wildwatch) — 生態族群模擬觀察遊戲  
-├── ♟️ [`app-dark-chess`](https://github.com/Youchenjiang/app-dark-chess) — 暗棋網頁對弈遊戲  
-├── 🍱 [`app-meal-ledger`](https://github.com/Youchenjiang/app-meal-ledger) — 餐費統計與記帳應用  
-└── 📖 [`app-novel-verse`](https://github.com/Youchenjiang/app-novel-verse) — 小說閱讀平台 *(Private)*  
+├── 🪟 [`Clickra`](https://github.com/Youchenjiang/Clickra) — Windows Shell productivity tool *(MS Store)*  
+├── ⌨️ [`app-tapster`](https://github.com/Youchenjiang/app-tapster) — Mouse and keyboard automation for Windows 11 *(WinUI 3 / MS Store)*  
+├── 🌐 [`app-portfolio`](https://github.com/Youchenjiang/app-portfolio) — Personal website and technical write-ups  
+├── 🐾 [`app-wildwatch`](https://github.com/Youchenjiang/app-wildwatch) — Wildlife population simulation and observation game  
+├── ♟️ [`app-dark-chess`](https://github.com/Youchenjiang/app-dark-chess) — Dark chess (Banqi) web game  
+├── 🍱 [`app-meal-ledger`](https://github.com/Youchenjiang/app-meal-ledger) — Meal expense tracking and statistics  
+└── 📖 [`app-novel-verse`](https://github.com/Youchenjiang/app-novel-verse) — Novel reading platform *(Private)*  
 
 ### ⚙️ Tools & Bots
-├── 🤖 [`tool-scripts`](https://github.com/Youchenjiang/tool-scripts) — 自動化腳本集 & Discord 廣播 Bot  
-├── 💬 [`Line-AI-Assistant`](https://github.com/Youchenjiang/Line-AI-Assistant) — LINE AI 助理機器人  
-└── 👾 [`loss-found-app-bot`](https://github.com/Youchenjiang/loss-found-app-bot) — Discord 伺服器互動 Bot *(Archived)*  
+├── 🤖 [`tool-scripts`](https://github.com/Youchenjiang/tool-scripts) — Automation scripts and a Discord broadcast bot  
+├── 💬 [`Line-AI-Assistant`](https://github.com/Youchenjiang/Line-AI-Assistant) — AI assistant bot for LINE  
+└── 👾 [`loss-found-app-bot`](https://github.com/Youchenjiang/loss-found-app-bot) — Interactive Discord server bot *(Archived)*  
 
 ### 📚 Knowledge Base
-├── 💡 [`kb-methods`](https://github.com/Youchenjiang/kb-methods) — 開發踩坑與解法精選筆記  
-├── 📑 [`kb-records`](https://github.com/Youchenjiang/kb-records) — 個人技術歷程與日常紀錄  
-├── 🔒 [`kb-private`](https://github.com/Youchenjiang/kb-private) — 個人通訊錄與健康檔案 *(Private)*  
-└── 🎹 [`kb-piano-sheets`](https://github.com/Youchenjiang/kb-piano-sheets) — 鋼琴樂譜庫  
+├── 💡 [`kb-methods`](https://github.com/Youchenjiang/kb-methods) — Selected development pitfalls and solutions  
+├── 📑 [`kb-records`](https://github.com/Youchenjiang/kb-records) — Technical journey and daily notes  
+├── 🔒 [`kb-private`](https://github.com/Youchenjiang/kb-private) — Personal contacts and health records *(Private)*  
+└── 🎹 [`kb-piano-sheets`](https://github.com/Youchenjiang/kb-piano-sheets) — Piano sheet music collection  
 
 ### 🎓 Learning & Practice
-├── 📊 [`learn-text-polarity`](https://github.com/Youchenjiang/learn-text-polarity) — 文本情感極性分析 (NLP)  
-├── 🎨 [`learn-frontend-projects`](https://github.com/Youchenjiang/learn-frontend-projects) — 現代前端互動介面練習集  
-├── 🔌 [`learn-webapi`](https://github.com/Youchenjiang/learn-webapi) — ASP.NET Core Web API 架構練習 *(Private)*  
-└── 🥋 [`learn-tennis-kata`](https://github.com/Youchenjiang/learn-tennis-kata) — TDD 測試驅動開發與重構練習 *(Tennis Kata)* *(Private)*  
+├── 📊 [`learn-text-polarity`](https://github.com/Youchenjiang/learn-text-polarity) — Text sentiment polarity analysis (NLP)  
+├── 🎨 [`learn-frontend-projects`](https://github.com/Youchenjiang/learn-frontend-projects) — Interactive front-end practice projects  
+├── 🔌 [`learn-webapi`](https://github.com/Youchenjiang/learn-webapi) — ASP.NET Core Web API architecture practice *(Private)*  
+└── 🥋 [`learn-tennis-kata`](https://github.com/Youchenjiang/learn-tennis-kata) — TDD and refactoring practice *(Tennis Kata)* *(Private)*  
 
 ### 🍴 Forks & Open Source
-├── 📑 [`zotero-arxiv-daily`](https://github.com/Youchenjiang/zotero-arxiv-daily) — arXiv 每日論文推薦  
-├── 🧠 [`minimind`](https://github.com/Youchenjiang/minimind) — 輕量 GPT 模型微調實驗  
-├── 📥 [`ebooks_downloader`](https://github.com/Youchenjiang/ebooks_downloader) — 電子書下載工具  
-├── 🕹️ [`Tetris-JS-HTML-CSS-Express`](https://github.com/Youchenjiang/Tetris-JS-HTML-CSS-Express) — 經典俄羅斯方塊  
-├── 👥 [`COSCUP-Lab`](https://github.com/Youchenjiang/COSCUP-Lab) — 開源人年會研習實驗  
-└── 📅 [`training-event`](https://github.com/Youchenjiang/training-event) — 資訊培訓活動整理  
+├── 📑 [`zotero-arxiv-daily`](https://github.com/Youchenjiang/zotero-arxiv-daily) — Daily arXiv paper recommendations  
+├── 🧠 [`minimind`](https://github.com/Youchenjiang/minimind) — Fine-tuning experiments with a lightweight GPT model  
+├── 📥 [`ebooks_downloader`](https://github.com/Youchenjiang/ebooks_downloader) — E-book downloader  
+├── 🕹️ [`Tetris-JS-HTML-CSS-Express`](https://github.com/Youchenjiang/Tetris-JS-HTML-CSS-Express) — Classic Tetris  
+├── 👥 [`COSCUP-Lab`](https://github.com/Youchenjiang/COSCUP-Lab) — COSCUP open source conference labs  
+└── 📅 [`training-event`](https://github.com/Youchenjiang/training-event) — IT training event materials  
 
 ---
 
@@ -166,7 +166,7 @@ $ tree ~/repositories/
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Youchenjiang&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" width="49%" />
 &nbsp;
-![GitHub Streak](https://streak-stats.demolab.com/?user=Youchenjiang&theme=radical&hide_border=true&width=49%)
+<img src="https://streak-stats.demolab.com/?user=Youchenjiang&theme=radical&hide_border=true" alt="GitHub Streak" width="49%" />
 
 </div>
 
