@@ -119,7 +119,7 @@ $ tree ~/repositories/
 ### 🚀 Applications & Products
 ├── 🪟 [`Clickra`](https://github.com/Youchenjiang/Clickra) — Windows Shell productivity tool *(MS Store)*  
 ├── ⌨️ [`TapStrum`](https://github.com/Youchenjiang/TapStrum) — Mouse and keyboard automation for Windows 11 *(WinUI 3 / MS Store)*  
-├── 🌐 [`app-portfolio`](https://github.com/Youchenjiang/app-portfolio) — Personal website and technical write-ups  
+├── 🌐 [`youchenjiang.github.io`](https://github.com/Youchenjiang/youchenjiang.github.io) — Personal website and technical write-ups *([visit](https://youchenjiang.github.io/))*  
 ├── 🐾 [`app-wildwatch`](https://github.com/Youchenjiang/app-wildwatch) — Wildlife population simulation and observation game  
 ├── ♟️ [`app-dark-chess`](https://github.com/Youchenjiang/app-dark-chess) — Dark chess (Banqi) web game  
 └── 🍱 [`app-meal-ledger`](https://github.com/Youchenjiang/app-meal-ledger) — Meal expense tracking and statistics  
