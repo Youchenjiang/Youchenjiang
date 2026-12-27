@@ -121,7 +121,7 @@ $ tree ~/repositories/
 ├── ⌨️ [`TapStrum`](https://github.com/Youchenjiang/TapStrum) — Mouse and keyboard automation for Windows 11 *(WinUI 3 / MS Store)*  
 ├── 🌐 [`youchenjiang.github.io`](https://github.com/Youchenjiang/youchenjiang.github.io) — Personal website and technical write-ups *([visit](https://youchenjiang.github.io/))*  
 ├── 🐾 [`app-wildwatch`](https://github.com/Youchenjiang/app-wildwatch) — Wildlife population simulation and observation game  
-├── ♟️ [`TriCrown`](https://github.com/Youchenjiang/TriCrown) — Dark chess (Banqi) web game  
+├── ♟️ [`TriCrown`](https://github.com/Youchenjiang/TriCrown) — Six board games for three players, on web and Android  
 └── 🍱 [`app-meal-ledger`](https://github.com/Youchenjiang/app-meal-ledger) — Meal expense tracking and statistics  
 
 ### ⚙️ Tools & Bots
