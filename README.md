@@ -131,7 +131,6 @@ $ tree ~/repositories/
 
 ### 📚 Knowledge Base
 ├── 💡 [`kb-methods`](https://github.com/Youchenjiang/kb-methods) — Selected development pitfalls and solutions  
-├── 📑 [`kb-records`](https://github.com/Youchenjiang/kb-records) — Technical journey and daily notes  
 └── 🎹 [`kb-piano-sheets`](https://github.com/Youchenjiang/kb-piano-sheets) — Piano sheet music collection  
 
 ### 🎓 Learning & Practice
