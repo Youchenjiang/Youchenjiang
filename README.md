@@ -113,8 +113,7 @@ $ tree ~/repositories/
 ### 🛡️ Security Research
 ├── 🚩 [`sec-compendium`](https://github.com/Youchenjiang/sec-compendium) — Security handbooks, curricula and study-group material  
 ├── 🧰 [`sec-range-kit`](https://github.com/Youchenjiang/sec-range-kit) — Reusable tools for CTF, forensics and cyber range exercises  
-├── 🔬 [`sec-code-research`](https://github.com/Youchenjiang/sec-code-research) — Knowledge base of code security papers  
-└── 🤖 [`wargame-bot`](https://github.com/Youchenjiang/wargame-bot) — Automation bot for HITCON Wargame challenges *(to be integrated)*  
+└── 🔬 [`sec-code-research`](https://github.com/Youchenjiang/sec-code-research) — Knowledge base of code security papers  
 
 ### 🚀 Applications & Products
 ├── 🪟 [`Clickra`](https://github.com/Youchenjiang/Clickra) — Windows Shell productivity tool *(MS Store)*  
